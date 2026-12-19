@@ -1,0 +1,630 @@
+import type { ClinicConfig } from '../types/clinic';
+
+export const defaultClinicConfig: ClinicConfig = {
+  id: 'aurelia-mumbai',
+  brand: {
+    name: 'Aurelia Dental Boutique',
+    shortWordmarkTop: 'AURELIA',
+    shortWordmarkBottom: 'DENTAL',
+    descriptor: 'DENTAL BOUTIQUE',
+    monogram: 'A',
+    domain: 'aureliadental.in',
+    externalBookingUrl: 'https://aureliadental.in/appointments',
+    agencyCredits: 'PROTECTED /// SECURED /// MONITORED — ONYX FRONT DESK SUITE',
+    splashSlides: [
+      {
+        title: 'Everyday Dentistry',
+        items: ['Deep cleaning', 'Gum treatment', 'Crowns'],
+      },
+      {
+        title: 'Complex Cases',
+        items: ['Periodontal surgery', 'Single implant', 'Full-mouth care'],
+      },
+    ],
+  },
+  contact: {
+    phoneDisplay: '+91 22 4892 7310',
+    phoneHref: 'tel:+912248927310',
+    whatsappNumber: '912248927310',
+    city: 'Mumbai',
+    region: 'MH',
+    cityDisplay: 'BANDRA WEST, MUMBAI',
+    address: 'Suite 402, The Crest, 16th Road, Pali Hill, Bandra West, Mumbai 400050',
+    mapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=Pali+Hill+Bandra+West+Mumbai+400050',
+    hoursDisplay: 'Mon – Sat · 10:00 AM – 2:00 PM & 4:30 PM – 8:30 PM',
+    defaultWeather: {
+      city: 'Mumbai',
+      latitude: 19.076,
+      longitude: 72.8777,
+      fallbackTempC: 28,
+      fallbackCondition: 'Clear',
+    },
+    socials: {
+      instagram: 'https://www.instagram.com/',
+      linkedin: 'https://www.linkedin.com/',
+      facebook: 'https://www.facebook.com/',
+      whatsapp: 'https://wa.me/912248927310',
+    },
+  },
+  media: {
+    hostessPosterUrl: '/src/assets/images/front_desk_hostess_1797590355773.jpg',
+  },
+  hero: {
+    headlineLines: ['A Healthier', 'Brighter', 'You'],
+    subtitleLines: ['MODERN DENTISTRY', 'HUMAN CONNECTION'],
+    rightPillarsTop: ['PREVENT', 'RESTORE', 'ENHANCE', 'CONFIDENCE'],
+    rightPillarsBottom: ['MODERN', 'DENTISTRY', 'A BRIGHTER', 'TOMORROW'],
+    tanyaQuote: '“Great dentistry begins with a conversation.”',
+    tanyaName: 'TANYA',
+    bottomTagline: 'Smile Different',
+    baselineTop: 'TECHNOLOGY MEETS COMPASSION',
+    baselineValues: 'BEAUTY / HEALTH / CONFIDENCE / FOR LIFE',
+  },
+  ratings: [
+    {
+      platform: 'Google',
+      score: '5.0',
+      count: 218,
+      url: 'https://www.google.com/maps',
+    },
+    {
+      platform: 'Practo',
+      score: '4.9',
+      count: 154,
+      url: 'https://www.practo.com/',
+    },
+    {
+      platform: 'Justdial',
+      score: '5.0',
+      count: 42,
+      url: 'https://www.justdial.com/',
+    },
+  ],
+  booking: {
+    title: 'Your visit',
+    subtitle: 'Share a few details and our front desk will confirm a calm, unhurried time.',
+    reasons: [
+      'Consultation',
+      'Dental implants',
+      'Smile makeover',
+      'Checkup',
+      "Something's wrong",
+      'TeleVisit',
+      'Other',
+    ],
+    privacyNotice:
+      'No payment or card details are collected here. Our desk confirms every visit directly.',
+  },
+  doctor: {
+    specialtyBadge: 'PERIODONTICS & IMPLANT SURGERY',
+    fullName: 'Dr. Ananya Deshmukh',
+    credentials: 'MDS, BDS',
+    motto: '“The chair does not change for a famous name.”',
+    bio: 'Trained in microscopic periodontics and prosthetic-driven implant surgery, Dr. Deshmukh founded Aurelia Dental Boutique on a simple refusal: clinical precision should never feel rushed, loud, or opaque. With an in-house digital ceramist bench and 3D CBCT diagnostics under one roof, every restoration is designed in daylight alongside the patient.',
+    timeline: [
+      {
+        year: '2008',
+        title: 'BDS — Nair Hospital Dental College, Mumbai',
+        detail: 'Graduated with university honors in restorative dentistry and oral pathology.',
+      },
+      {
+        year: '2012',
+        title: 'MDS in Periodontology & Implantology',
+        detail: 'Masters thesis on minimally invasive soft-tissue grafting and peri-implant aesthetics.',
+      },
+      {
+        year: '2015',
+        title: 'Fellowship — Microsurgical Periodontics, Zurich',
+        detail: 'Advanced clinical residency in Zeiss-guided microsurgery and ceramic occlusion.',
+      },
+      {
+        year: '2018',
+        title: 'Visiting Faculty — Restorative & Implant Study Club',
+        detail: 'Mentoring specialists across Mumbai and Pune on interdisciplinary full-mouth rehabilitation.',
+      },
+      {
+        year: '2021',
+        title: 'Founder & Lead Clinician — Aurelia Dental Boutique',
+        detail: 'Opened the Pali Hill private suite integrating 3D scanning, in-house ceramist lab, and quiet recovery rooms.',
+      },
+    ],
+    badges: [
+      'DCI REGISTERED',
+      'VERIFIED CLINICIAN',
+      'TOP RATED MUMBAI',
+      'BOARD CERTIFIED MDS',
+      'CONCIERGE SUITE',
+    ],
+    languages: ['ENGLISH', 'HINDI', 'MARATHI', 'GUJARATI'],
+    associations: [
+      'Dental Council of India (DCI) — Reg. MH-A28419',
+      'Indian Society of Periodontology (ISP)',
+      'Indian Dental Association (IDA) — Mumbai Branch',
+      'International Team for Implantology (ITI) Member',
+    ],
+    disclaimer:
+      'Credentials and association memberships are listed for patient orientation only and do not constitute an endorsement or guarantee of clinical outcome. Individual treatment plans are determined strictly after in-person examination and diagnostic imaging.',
+  },
+  careFlow: {
+    tagline: 'The plan, in the order a visit actually uses it.',
+    theDay: [
+      {
+        id: 'day-1',
+        title: 'Start with the problem',
+        body: 'Before anyone picks up a mirror, we sit in the lounge and listen. Tell us what hurts, what feels fragile, or what you have avoided showing in photographs. A good clinical record begins in your own words, not a rushed checklist.',
+      },
+      {
+        id: 'day-2',
+        title: 'Five steps',
+        body: 'Every first visit follows five calm stages: unhurried conversation, high-resolution optical 3D scan, low-dose CBCT or digital radiograph when indicated, side-by-side screen review of your teeth, and a written sequenced plan with transparent figures.',
+      },
+      {
+        id: 'day-3',
+        title: 'The day itself',
+        body: 'We reserve sixty to seventy-five minutes for a comprehensive consultation so there is no overlap in the waiting room. You see exactly what the clinician sees on a calibrated chairside monitor—never jargon without visuals.',
+      },
+      {
+        id: 'day-4',
+        title: 'Records',
+        body: 'Your intraoral scans, digital radiographs, shade photographs, and written plan belong to you. We provide a clean summary link after your visit so you can review options privately or share them with family.',
+      },
+      {
+        id: 'day-5',
+        title: 'Comfort',
+        body: 'Warm topical numbing gels, buffered micro-anesthesia, noise-canceling acoustics, and unhurried pauses are standard in every suite. If you carry past dental anxiety, let Tanya know beforehand so we pace the first meeting gently.',
+      },
+      {
+        id: 'day-6',
+        title: 'Flying in',
+        body: 'Many NRI and outstation patients travel to Mumbai for implant or ceramic rehabilitation. We begin with a TeleVisit to review existing scans, then block consecutive morning sessions with our in-house lab so try-ins happen without wasted travel days.',
+      },
+      {
+        id: 'day-7',
+        title: 'Three quiet days',
+        body: 'For complex full-mouth or multi-implant work, we reserve dedicated quiet calendar blocks—no double-booking, direct access to the ceramist, and a structured 72-hour post-procedure check-in with the doctor.',
+      },
+      {
+        id: 'day-8',
+        title: 'After hours',
+        body: 'Active surgical patients receive a direct clinician line for post-operative questions. For non-surgical discomfort outside clinic hours, leave a note with Tanya and our front desk opens first-slot triage the next morning.',
+      },
+    ],
+    theWork: [
+      {
+        id: 'work-tmj',
+        category: 'JOINT',
+        title: 'TMJ & Bite Equilibrium',
+        summary: 'Stabilizing jaw clicking, morning tension, and uneven tooth wear.',
+        body: 'Before placing porcelain or implants, we evaluate how your jaw joint seats at rest. Digital occlusal mapping and precision deprogrammer splints protect natural enamel and restorations from silent nocturnal grinding.',
+      },
+      {
+        id: 'work-occlusion',
+        category: 'JOINT',
+        title: 'Occlusal Reconstruction',
+        summary: 'Rebalancing vertical dimension when years of wear shorten teeth.',
+        body: 'Using reversible 3D-printed mockups, you test-drive a restored bite for several weeks before a single permanent ceramic is bonded—ensuring speech, chewing, and facial proportions feel effortless.',
+      },
+      {
+        id: 'work-implant',
+        category: 'REBUILD',
+        title: 'Guided Dental Implants',
+        summary: '3D CBCT-guided titanium and zirconia root replacement.',
+        body: 'Every implant position is planned digitally in three dimensions before surgery using Swiss titanium fixtures and custom surgical guides, minimizing incisions and accelerating bone integration.',
+      },
+      {
+        id: 'work-fullmouth',
+        category: 'REBUILD',
+        title: 'Full-Mouth Rehabilitation',
+        summary: 'Phased restoration of function, gums, and natural aesthetics.',
+        body: 'When multiple teeth are failing or worn down, we sequence periodontal stabilization, implant foundation, and custom layered ceramics into a predictable calendar rather than piecemeal repairs.',
+      },
+      {
+        id: 'work-bone',
+        category: 'REBUILD',
+        title: 'Bone & Soft-Tissue Grafting',
+        summary: 'Rebuilding lost jaw volume and natural gum architecture.',
+        body: 'Microsurgical sinus lifts, ridge preservation, and connective tissue grafts restore natural gum contours around teeth and implants so restorations emerge organically from the tissue.',
+      },
+      {
+        id: 'work-lab',
+        category: 'REBUILD',
+        title: 'In-House Digital Lab & CBCT',
+        summary: 'Chairside shade matching and same-week ceramic refinement.',
+        body: 'Because our master ceramist works steps away from the treatment chair, subtle translucency, surface texture, and bite adjustments are refined in real time rather than couriered back and forth.',
+      },
+      {
+        id: 'work-veneers',
+        category: 'SMILE',
+        title: 'Minimal-Prep Porcelain Veneers',
+        summary: 'Hand-layered lithium disilicate veneers with lifelike translucency.',
+        body: 'We reject opaque, chalk-white uniformity. Each veneer is designed around your lip dynamics, facial midline, and natural enamel opalescence—conserving as much healthy tooth structure as possible.',
+      },
+      {
+        id: 'work-contour',
+        category: 'SMILE',
+        title: 'Laser Gum Contouring & Aesthetics',
+        summary: 'Refining uneven gumlines for balanced tooth proportions.',
+        body: 'Gentle laser and microsurgical crown lengthening frame the smile symmetrically with minimal downtime, often transforming tooth proportions without even touching enamel.',
+      },
+      {
+        id: 'work-perio',
+        category: 'TEETH',
+        title: 'Microscopic Periodontal Therapy',
+        summary: 'Stopping gum bleeding, recession, and silent bone loss.',
+        body: 'Healthy foundations come before cosmetics. Magnified ultrasonic debridement, pocket stabilization, and tailored hygiene recall arrest periodontal inflammation for the long term.',
+      },
+      {
+        id: 'work-crowns',
+        category: 'TEETH',
+        title: 'Biomimetic Crowns & Onlays',
+        summary: 'Metal-free zirconia and ceramic restorations sealed under magnification.',
+        body: 'When a tooth is fractured or heavily filled, precision-milled ceramic onlays and crowns reinforce remaining enamel without bulky dark metal margins at the gumline.',
+      },
+      {
+        id: 'work-endo',
+        category: 'TEETH',
+        title: 'Microscope Root Canal Care',
+        summary: 'Pain-free single-sitting endodontics under 20x magnification.',
+        body: 'Zeiss optical magnification reveals hidden micro-canals and hairline cracks, allowing thorough disinfection and durable sealing so natural teeth stay in service for decades.',
+      },
+      {
+        id: 'work-aligners',
+        category: 'MOVE',
+        title: 'Digital Clear Aligners',
+        summary: 'Discreet orthodontic alignment integrated with smile design.',
+        body: 'Using 3D intraoral scanning instead of messy putty impressions, clear aligners gently align crowding and spacing—often eliminating the need for aggressive tooth preparation before veneers.',
+      },
+    ],
+    workPricingNote:
+      'Looking for indicative Mumbai fee ranges before your visit? Open Explore from the front desk for orientation figures across all 12 core procedures.',
+    cases: [
+      {
+        id: 'case-1',
+        title: '01. Single Anterior Implant in the Aesthetic Zone',
+        meta: 'Implantology · Soft-Tissue Craft',
+        body: 'Fractured upper central incisor replaced with immediate 3D-guided implant placement, connective tissue graft, and custom screw-retained zirconia crown matched under daylight to the neighboring tooth.',
+      },
+      {
+        id: 'case-2',
+        title: '02. Six Minimal-Prep Porcelain Veneers for Worn Enamel',
+        meta: 'Smile Design · Biomimetic',
+        body: 'Restored 2.5 mm of lost incisal edge from years of acidic erosion and grinding using ultra-thin hand-layered ceramics and a protective night guard.',
+      },
+      {
+        id: 'case-3',
+        title: '03. Full-Arch Fixed Implant Bridge (All-on-4)',
+        meta: 'Full-Mouth · Surgical Prosthetics',
+        body: 'Transitioned a patient struggling with failing bridgework to a fixed, screw-retained full-arch provisional within 48 hours, followed by a milled titanium-zirconia definitive arch.',
+      },
+      {
+        id: 'case-4',
+        title: '04. Microscopic Gum Recession Coverage',
+        meta: 'Periodontics · Microsurgery',
+        body: 'Tunnel-technique soft-tissue grafting resolved cold sensitivity and elongated root exposure across four upper premolars without visible surface incisions.',
+      },
+      {
+        id: 'case-5',
+        title: '05. Clear Aligners + Edge Bonding Without Veneers',
+        meta: 'Orthodontics · Conservative',
+        body: 'Nine months of discreet clear aligner therapy uprighted crowded lower incisors and closed midline spacing, finished with conservative micro-composite polishing.',
+      },
+      {
+        id: 'case-6',
+        title: '06. Collapsed Bite & TMJ Tension Rehabilitation',
+        meta: 'Occlusion · Joint Care',
+        body: 'Deprogrammed chronic morning jaw fatigue over eight weeks before rebuilding posterior molar height with bonded lithium disilicate onlays.',
+      },
+      {
+        id: 'case-7',
+        title: '07. Replacing Ten-Year-Old Dark-Margin Crowns',
+        meta: 'Prosthodontics · Aesthetics',
+        body: 'Removed four metal-fused crowns showing grey gum shadows, healed inflamed gum margins over four weeks, and seated translucent all-ceramic crowns.',
+      },
+      {
+        id: 'case-8',
+        title: '08. NRI Ten-Day Sequenced Implant Crown Completion',
+        meta: 'Outstation Care · In-House Lab',
+        body: 'Pre-planned via TeleVisit from London; completed digital abutment design, bisque try-in, and final delivery across two calm Bandra visits.',
+      },
+      {
+        id: 'case-9',
+        title: '09. Laser Gingival Harmony for Gummy Smile',
+        meta: 'Aesthetic Periodontics',
+        body: 'Balanced asymmetric gum heights across six upper front teeth using guided soft-tissue sculpting—achieving natural tooth length with zero ceramic drilling.',
+      },
+      {
+        id: 'case-10',
+        title: '10. Microscope Re-Treatment of Failing Molar Root Canal',
+        meta: 'Endodontics · Preservation',
+        body: 'Located a missed fourth canal under 20x magnification, resolved chronic infection, and saved a molar previously recommended for extraction.',
+      },
+      {
+        id: 'case-11',
+        title: '11. Periodontal Stabilization Prior to Pregnancy',
+        meta: 'Preventive Care',
+        body: 'Gentle quadrant-by-quadrant ultrasonic hygiene therapy eliminated bleeding gums and established a safe maintenance rhythm.',
+      },
+    ],
+    notes: [
+      {
+        id: 'note-1',
+        title: 'Why We Never Quote a Smile Makeover Before Checking the Gums',
+        meta: '6 min read · Clinical Philosophy',
+        body: 'Porcelain bonded over inflamed gums or an unstable bite rarely survives five quiet years. In our suite, aesthetics is never a coat of paint—it is the visible consequence of calm tissue health, balanced jaw forces, and disciplined diagnosis. Spending one unhurried hour mapping the foundation prevents a decade of preventable rework.',
+      },
+      {
+        id: 'note-2',
+        title: 'The Quiet Value of Restraint in Modern Cosmetic Dentistry',
+        meta: '7 min read · Aesthetics',
+        body: 'The finest dental work goes completely unnoticed in conversation. People remark that you look well-rested, never that you had dental work done. Achieving that restraint requires preserving natural enamel wherever possible, matching subtle incisal translucency, and resisting trends that age poorly.',
+      },
+      {
+        id: 'note-3',
+        title: 'What an In-House Ceramist Changes for the Patient in the Chair',
+        meta: '5 min read · Craft & Technology',
+        body: 'Traditional dentistry sends molds to an off-site technician who has never seen your face, complexion, or the way you smile mid-sentence. Having a digital ceramist studio ten steps down the corridor turns shade selection into a direct dialogue in natural daylight.',
+      },
+      {
+        id: 'note-4',
+        title: 'Preparing for Your First Visit When You Have Avoided Dentists for Years',
+        meta: '6 min read · Patient Comfort',
+        body: 'Dental hesitation is rarely about pain alone—it is usually about feeling rushed, judged, or spoken over while reclined in a chair. Our first appointment starts upright in conversation, with zero judgment about past gaps in care and complete control over the pace.',
+      },
+      {
+        id: 'note-5',
+        title: 'Understanding Implant Longevity: Bone, Hygiene, and Maintenance',
+        meta: '8 min read · Implantology',
+        body: 'A titanium implant cannot develop a cavity, yet the living gum and bone cradling it require the same calm stewardship as natural teeth. We explain CBCT bone density, screw-retained cleanability, and simple six-month maintenance habits before surgery ever begins.',
+      },
+    ],
+    roomsInfo: [
+      {
+        id: 'room-info-1',
+        title: 'The Waiting Lounge',
+        body: 'Designed without a television or crowded row of plastic chairs. Filtered botanical air, pale travertine, and daylight keep arrivals calm while our desk prepares your private suite.',
+      },
+      {
+        id: 'room-info-2',
+        title: 'Diagnostic & Optical Scanning',
+        body: 'Every treatment suite is equipped with optical 3D intraoral scanners—replacing gag-inducing putty molds with crisp, radiation-free digital models in under three minutes.',
+      },
+      {
+        id: 'room-info-3',
+        title: 'Class-B Sterilization Core',
+        body: 'Hospital-grade European Class-B vacuum autoclaves, single-use sterile pouches with chemical indicators, and purified dental waterlines operate continuously behind glass doors.',
+      },
+      {
+        id: 'room-info-4',
+        title: 'In-House Ceramist Studio',
+        body: 'Five-axis ceramic milling, binocular microscopes, and calibrated daylight lamps allow our clinicians and ceramist to co-craft veneers and implant crowns on-site.',
+      },
+      {
+        id: 'room-info-5',
+        title: 'Dedicated Implant & Periodontal Suite',
+        body: 'A quiet, isolated surgical room with Zeiss optical magnification and positive-pressure HEPA air filtration reserved for implant placement and microsurgical grafting.',
+      },
+    ],
+    house: [
+      {
+        id: 'house-1',
+        title: 'Community Preventive Outreach',
+        body: 'One Saturday each quarter, our clinical team conducts complimentary periodontal screening and oral hygiene workshops for senior citizens and municipal school staff across Bandra and Khar.',
+      },
+      {
+        id: 'house-2',
+        title: 'Home-Care Welcome Kit',
+        body: 'Post-surgical and implant patients leave with an ultra-soft Swiss surgical brush, curated interdental sizing guide, and written recovery timeline tailored to their exact procedure.',
+      },
+      {
+        id: 'house-3',
+        title: 'Transparent Written Estimates',
+        body: 'Before any procedure begins, you receive an itemized written plan detailing clinical steps, timelines, and staged payment milestones—never surprise additions at checkout.',
+      },
+      {
+        id: 'house-4',
+        title: 'Front Desk Privacy & Payment Policy',
+        body: 'Tanya and our online front desk never request credit card numbers, UPI PINs, OTPs, or advance medical records over unencrypted chat. All clinical payments occur exclusively against verified clinic invoices.',
+      },
+    ],
+    emergencyDisclaimer:
+      'This care overview is for clinical orientation only and is not medical advice or emergency triage. For severe facial swelling, uncontrolled bleeding, or acute trauma, contact emergency services (112 / 108 in India) or visit the nearest hospital emergency department immediately.',
+  },
+  pricing: {
+    title: 'Pricing of procedures',
+    subtitle: 'What similar care tends to cost in Mumbai. The visit writes the real figure.',
+    currencySymbol: '₹',
+    disclaimer:
+      'Orientation only. Not a fee schedule and not a promise of outcome. Mumbai ranges; exact fees follow examination and imaging.',
+    procedures: [
+      {
+        id: 'proc-1',
+        name: 'Deep cleaning',
+        range: '₹2,500 – ₹6,500',
+        note: 'Ultrasonic scaling, subgingival biofilm removal, and enamel polishing.',
+      },
+      {
+        id: 'proc-2',
+        name: 'Gum treatment',
+        range: '₹6,000 – ₹18,000',
+        note: 'Non-surgical quadrant periodontal therapy and laser pocket disinfection.',
+      },
+      {
+        id: 'proc-3',
+        name: 'Periodontal surgery',
+        range: '₹15,000 – ₹45,000',
+        note: 'Microsurgical flap access, regenerative membrane care, and stabilization.',
+      },
+      {
+        id: 'proc-4',
+        name: 'Gum graft',
+        range: '₹14,000 – ₹32,000',
+        note: 'Soft-tissue recession coverage performed under optical magnification.',
+      },
+      {
+        id: 'proc-5',
+        name: 'Gum contouring',
+        range: '₹8,000 – ₹24,000',
+        note: 'Aesthetic laser gingival sculpting for symmetrical smile framing.',
+      },
+      {
+        id: 'proc-6',
+        name: 'Bone graft',
+        range: '₹12,000 – ₹35,000',
+        note: 'Socket preservation or guided ridge augmentation ahead of implant care.',
+      },
+      {
+        id: 'proc-7',
+        name: 'Single implant',
+        range: '₹32,000 – ₹65,000',
+        note: '3D-guided Swiss/German implant fixture, custom abutment, and ceramic crown.',
+      },
+      {
+        id: 'proc-8',
+        name: 'Implant denture',
+        range: '₹1,40,000 – ₹2,80,000',
+        note: 'Locator-retained overdenture anchored on two to four implants for stability.',
+      },
+      {
+        id: 'proc-9',
+        name: 'All-on-X',
+        range: '₹3,20,000 – ₹6,50,000',
+        note: 'Fixed full-arch implant bridge with digital provisional and final zirconia arch.',
+      },
+      {
+        id: 'proc-10',
+        name: 'Crown',
+        range: '₹9,000 – ₹22,000',
+        note: 'Metal-free monolithic zirconia or hand-layered E-Max ceramic crown.',
+      },
+      {
+        id: 'proc-11',
+        name: 'Porcelain veneer',
+        range: '₹14,000 – ₹28,000',
+        note: 'Minimal-prep hand-layered ceramic veneer matched in our in-house lab.',
+      },
+      {
+        id: 'proc-12',
+        name: 'Full-mouth care',
+        range: '₹1,80,000 – ₹8,50,000+',
+        note: 'Sequenced periodontal, occlusal, implant, and ceramic rehabilitation.',
+      },
+    ],
+  },
+  roomsGallery: [
+    {
+      id: 'waiting-area',
+      label: 'WAITING AREA',
+      caption: 'The chairs are just past the desk.',
+      detail: 'Quiet daylight lounge with travertine stone, zero clinical rush, and private check-in.',
+      mediaUrl: '/src/assets/images/room_waiting_area_1797590356555.jpg',
+      mediaType: 'image',
+    },
+    {
+      id: 'corridor',
+      label: 'CORRIDOR',
+      caption: 'Fluted oak and acoustic stillness between suites.',
+      detail: 'Sound-isolated passages separating arrival, diagnostics, and private clinical rooms.',
+      mediaUrl: '/src/assets/images/room_corridor_1797590357677.jpg',
+      mediaType: 'image',
+    },
+    {
+      id: 'treatment-room',
+      label: 'TREATMENT ROOM',
+      caption: 'Natural daylight and calm sightlines from the chair.',
+      detail: 'Ergonomic restorative suite with optical 3D scanner and calibrated overhead daylight LED.',
+      mediaUrl: '/src/assets/images/room_treatment_1797590359327.jpg',
+      mediaType: 'image',
+    },
+    {
+      id: 'the-lab',
+      label: 'THE LAB',
+      caption: 'Where shade and translucency are refined ten steps away.',
+      detail: 'In-house CAD/CAM milling and master ceramist bench under binocular magnification.',
+      mediaUrl: '/src/assets/images/room_lab_1797590357689.jpg',
+      mediaType: 'image',
+    },
+    {
+      id: 'surgery-room',
+      label: 'SURGERY ROOM',
+      caption: 'Dedicated microsurgical calm for implants and grafting.',
+      detail: 'Positive-pressure surgical suite with Zeiss magnification and Class-B sterile core.',
+      mediaUrl: '/src/assets/images/room_surgery_1797590360164.jpg',
+      mediaType: 'image',
+    },
+  ],
+  tanya: {
+    welcomeCaption: 'Welcome to Aurelia. How would you like to begin today?',
+    captionsByAction: {
+      booking: "Wonderful. I'll take a few details so we can set up your visit.",
+      televisit: "A remote visit works. I'll take a few details, and the clinic will confirm.",
+      telechat: "I'm listening. Ask about treatments, fees, timings, or the doctor.",
+      doctor: 'Private clients meet the doctor in the suite. I can show you her background.',
+      care: 'Here is how a visit unfolds—step by step, without surprises.',
+      pricing: 'These are orientation ranges for Mumbai. Your examination sets the exact plan.',
+      rooms: 'Let me show you through the five rooms of the suite.',
+    },
+    paymentSafetyReply:
+      'For your security, please never share card numbers, UPI PINs, or OTPs in chat. Our desk only handles billing in person against an official invoice.',
+    fallbackReply:
+      'I can help you explore procedure pricing, meet Dr. Deshmukh, tour our rooms, or request an appointment. Would you like to start your visit?',
+    faqKnowledgeBase: [
+      {
+        id: 'faq-book',
+        keywords: ['book', 'appointment', 'visit', 'schedule', 'slot', 'consultation', 'tomorrow'],
+        answer:
+          'We would be glad to host you. Share your preferred morning or evening window and our front desk will confirm your slot directly.',
+        suggestedView: 'booking',
+        suggestedLabel: 'Open booking sheet',
+      },
+      {
+        id: 'faq-price',
+        keywords: ['cost', 'price', 'pricing', 'fee', 'fees', 'charges', 'much', 'expensive', 'emi'],
+        answer:
+          'We publish clear Mumbai orientation ranges for 12 core procedures—from deep cleaning (₹2,500–₹6,500) to single implants (₹32,000–₹65,000).',
+        suggestedView: 'pricing',
+        suggestedLabel: 'Explore procedure pricing',
+      },
+      {
+        id: 'faq-doctor',
+        keywords: ['doctor', 'dentist', 'ananya', 'deshmukh', 'credentials', 'qualification', 'mds', 'experience'],
+        answer:
+          'Dr. Ananya Deshmukh (MDS, Periodontics & Implant Surgery) leads the clinic with microsurgical training from Zurich and an in-house digital lab.',
+        suggestedView: 'doctor',
+        suggestedLabel: 'View doctor profile',
+      },
+      {
+        id: 'faq-rooms',
+        keywords: ['room', 'rooms', 'tour', 'clinic', 'lab', 'inside', 'photos', 'clean', 'steril'],
+        answer:
+          'Our Pali Hill suite includes a quiet waiting lounge, restorative rooms, an in-house ceramist lab, and a dedicated microsurgical room.',
+        suggestedView: 'rooms',
+        suggestedLabel: 'Tour the rooms',
+      },
+      {
+        id: 'faq-hours',
+        keywords: ['time', 'timing', 'hours', 'open', 'sunday', 'saturday', 'address', 'location', 'where', 'bandra'],
+        answer:
+          'We are at Suite 402, 16th Road, Pali Hill, Bandra West, Mumbai — open Mon to Sat, 10:00 AM–2:00 PM & 4:30 PM–8:30 PM.',
+        suggestedView: 'care',
+        suggestedLabel: 'See visit details',
+      },
+      {
+        id: 'faq-pain',
+        keywords: ['pain', 'hurt', 'toothache', 'emergency', 'swelling', 'bleeding', 'urgent', 'anxiety', 'scared'],
+        answer:
+          'If you are in acute pain or swelling, please call the desk directly or mark "Something\'s wrong" on the visit card for priority triage.',
+        suggestedView: 'booking',
+        suggestedLabel: 'Request priority visit',
+      },
+      {
+        id: 'faq-televisit',
+        keywords: ['online', 'remote', 'video', 'televisit', 'nri', 'flying', 'abroad', 'outstation'],
+        answer:
+          'A TeleVisit lets Dr. Deshmukh review your existing X-rays or concerns over video before you travel to Mumbai.',
+        suggestedView: 'booking',
+        suggestedLabel: 'Request a TeleVisit',
+      },
+    ],
+  },
+};

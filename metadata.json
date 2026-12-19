@@ -1,0 +1,6 @@
+{
+  "name": "Onyx Dental — Front Desk",
+  "description": "Luxury spatial front desk web template for modern Indian dental clinics, inspired by onyx.doctor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

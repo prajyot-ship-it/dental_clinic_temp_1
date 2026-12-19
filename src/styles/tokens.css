@@ -1,0 +1,42 @@
+:root {
+  /* Palette Tokens (Exact Reference Spec) */
+  --color-splash-bg: #e8eef2;
+  --color-splash-ink: #1e3447;
+  --color-text-primary: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.72);
+  --color-text-subtle: rgba(255, 255, 255, 0.56);
+
+  /* Glassmorphism Surfaces */
+  --color-glass-phone: rgba(255, 255, 255, 0.08);
+  --color-glass-weather: rgba(255, 255, 255, 0.11);
+  --color-glass-action: rgba(28, 36, 46, 0.42);
+  --color-glass-action-hover: rgba(34, 44, 56, 0.58);
+  --color-glass-input: rgba(24, 32, 42, 0.46);
+  --color-glass-rating: rgba(16, 22, 30, 0.58);
+  --color-glass-sheet: rgba(14, 19, 28, 0.78);
+  --color-glass-menu: rgba(10, 15, 24, 0.86);
+
+  /* Hairline Borders */
+  --color-border-subtle: rgba(255, 255, 255, 0.16);
+  --color-border-action: rgba(255, 255, 255, 0.32);
+  --color-border-sheet: rgba(255, 255, 255, 0.14);
+
+  /* Accents */
+  --color-accent-gold: #e8b954;
+  --color-accent-blush: rgba(244, 194, 194, 0.22);
+  --color-gallery-bg: #0c121c;
+
+  /* Z-Index Contract (Preventing Reference Overlaps) */
+  --z-stage: 0;
+  --z-vignette: 10;
+  --z-chrome: 20;
+  --z-comet: 25;
+  --z-scrim: 30;
+  --z-overlay: 40;
+  --z-splash: 45;
+  --z-menu: 50;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Palatino, Georgia, serif;
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+}
