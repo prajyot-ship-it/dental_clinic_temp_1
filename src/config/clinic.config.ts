@@ -48,7 +48,7 @@ export const defaultClinicConfig: ClinicConfig = {
     },
   },
   media: {
-    hostessPosterUrl: '/src/assets/images/front_desk_hostess_1797590355773.jpg',
+    hostessPosterUrl: './src/assets/images/front_desk_hostess_1797590355773.jpg',
   },
   hero: {
     headlineLines: ['A Healthier', 'Brighter', 'You'],
@@ -517,7 +517,7 @@ export const defaultClinicConfig: ClinicConfig = {
       label: 'WAITING AREA',
       caption: 'The chairs are just past the desk.',
       detail: 'Quiet daylight lounge with travertine stone, zero clinical rush, and private check-in.',
-      mediaUrl: '/src/assets/images/room_waiting_area_1797590356555.jpg',
+      mediaUrl: './src/assets/images/room_waiting_area_1797590356555.jpg',
       mediaType: 'image',
     },
     {
@@ -525,7 +525,7 @@ export const defaultClinicConfig: ClinicConfig = {
       label: 'CORRIDOR',
       caption: 'Fluted oak and acoustic stillness between suites.',
       detail: 'Sound-isolated passages separating arrival, diagnostics, and private clinical rooms.',
-      mediaUrl: '/src/assets/images/room_corridor_1797590357677.jpg',
+      mediaUrl: './src/assets/images/room_corridor_1797590357677.jpg',
       mediaType: 'image',
     },
     {
@@ -533,7 +533,7 @@ export const defaultClinicConfig: ClinicConfig = {
       label: 'TREATMENT ROOM',
       caption: 'Natural daylight and calm sightlines from the chair.',
       detail: 'Ergonomic restorative suite with optical 3D scanner and calibrated overhead daylight LED.',
-      mediaUrl: '/src/assets/images/room_treatment_1797590359327.jpg',
+      mediaUrl: './src/assets/images/room_treatment_1797590359327.jpg',
       mediaType: 'image',
     },
     {
@@ -541,7 +541,7 @@ export const defaultClinicConfig: ClinicConfig = {
       label: 'THE LAB',
       caption: 'Where shade and translucency are refined ten steps away.',
       detail: 'In-house CAD/CAM milling and master ceramist bench under binocular magnification.',
-      mediaUrl: '/src/assets/images/room_lab_1797590357689.jpg',
+      mediaUrl: './src/assets/images/room_lab_1797590357689.jpg',
       mediaType: 'image',
     },
     {
@@ -549,7 +549,7 @@ export const defaultClinicConfig: ClinicConfig = {
       label: 'SURGERY ROOM',
       caption: 'Dedicated microsurgical calm for implants and grafting.',
       detail: 'Positive-pressure surgical suite with Zeiss magnification and Class-B sterile core.',
-      mediaUrl: '/src/assets/images/room_surgery_1797590360164.jpg',
+      mediaUrl: './src/assets/images/room_surgery_1797590360164.jpg',
       mediaType: 'image',
     },
   ],

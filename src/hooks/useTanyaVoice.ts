@@ -80,6 +80,13 @@ export function useTanyaVoice(): TanyaVoiceController {
       }
       activeSourceRef.current = null;
     }
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // Ignore speechSynthesis cancel errors
+      }
+    }
     stopMeter();
     setIsSynthesizing(false);
     setIsSpeaking(false);
@@ -194,17 +201,74 @@ export function useTanyaVoice(): TanyaVoiceController {
           }
         } catch (err: unknown) {
           if (err instanceof DOMException && err.name === 'AbortError') return;
-          if (seq === requestSeqRef.current) {
+          if (seq !== requestSeqRef.current) return;
+
+          // Static-host fallback (e.g., GitHub Pages where /api/tanya/speak does not exist):
+          // speak cleanly via browser Web Speech Synthesis and animate subtle vocal cadence.
+          if (
+            typeof window !== 'undefined' &&
+            'speechSynthesis' in window &&
+            !isMutedRef.current
+          ) {
             setIsSynthesizing(false);
-            setIsSpeaking(false);
-            setVoiceError(
-              err instanceof Error ? err.message : 'Unable to play voice audio.'
-            );
+            setVoiceError(null);
+            try {
+              const utterance = new SpeechSynthesisUtterance(text);
+              const voices = window.speechSynthesis.getVoices();
+              const preferred =
+                voices.find((v) => /en-(IN|GB|US)/i.test(v.lang) && /female|samantha|victoria|karen|veena|google/i.test(v.name)) ||
+                voices.find((v) => /^en/i.test(v.lang));
+              if (preferred) utterance.voice = preferred;
+              utterance.rate = 0.96;
+              utterance.pitch = 1.04;
+
+              const startTime = performance.now();
+              const pulseFallbackMeter = (now: number) => {
+                if (seq !== requestSeqRef.current) {
+                  audioLevelRef.current = 0;
+                  return;
+                }
+                const t = (now - startTime) / 1000;
+                audioLevelRef.current = 0.25 + 0.35 * Math.abs(Math.sin(t * 7.5)) * Math.abs(Math.cos(t * 2.3));
+                meterRafRef.current = window.requestAnimationFrame(pulseFallbackMeter);
+              };
+
+              utterance.onstart = () => {
+                if (seq === requestSeqRef.current) {
+                  setIsSpeaking(true);
+                  meterRafRef.current = window.requestAnimationFrame(pulseFallbackMeter);
+                }
+              };
+              utterance.onend = () => {
+                if (seq === requestSeqRef.current) {
+                  stopMeter();
+                  setIsSpeaking(false);
+                }
+              };
+              utterance.onerror = () => {
+                if (seq === requestSeqRef.current) {
+                  stopMeter();
+                  setIsSpeaking(false);
+                }
+              };
+
+              window.speechSynthesis.cancel();
+              window.speechSynthesis.speak(utterance);
+              return;
+            } catch {
+              // Fall through to silent state if speechSynthesis fails
+            }
           }
+
+          setIsSynthesizing(false);
+          setIsSpeaking(false);
+          setVoiceError(
+            err instanceof Error ? err.message : 'Unable to play voice audio.'
+          );
         }
       })();
     },
-    [ensureAudioContext, playAudioBuffer, stop]
+    [ensureAudioContext, playAudioBuffer, stop, stopMeter]
   );
 
   const toggleMute = useCallback(() => {
